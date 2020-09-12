@@ -48,7 +48,7 @@
 | created_at            | datetime  | not_null                       |
 | updated_at            | datetime  | not_null                       |
 
-### Joins_table
+### expense_details_table
 
 | column_name | data_type | details                        |
 |-------------|-----------|--------------------------------|
