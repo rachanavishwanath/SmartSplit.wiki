@@ -1,4 +1,4 @@
-users_table
+### users_table
 
 | column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
@@ -10,7 +10,7 @@ users_table
 | created_at      | datetime  | not_null                  |
 | updated_at      | datetime  | not_null                  |
 
-user_finance_table
+### user_finance_table
 
 | column_name       | data_type | details               |
 |-------------------|-----------|-----------------------|
@@ -21,7 +21,7 @@ user_finance_table
 | created_at        | datetime  | not_null              |
 | updated_at        | datetime  | not_null              |
 
-friends_table
+### friends_table
 
 | column_name | data_type | details                        |
 |-------------|-----------|--------------------------------|
@@ -31,7 +31,7 @@ friends_table
 | created_at  | datetime  | not_null                       |
 | updated_at  | datetime  | not_null                       |
 
-expense_table
+### expense_table
 
 | column_name           | data_type | details                        |
 |-----------------------|-----------|--------------------------------|
@@ -49,7 +49,7 @@ expense_table
 | created_at            | datetime  | not_null                       |
 | updated_at            | datetime  | not_null                       |
 
-category_table
+### category_table
 
 | column_name       | data_type | details               |
 |-------------------|-----------|-----------------------|
@@ -62,7 +62,7 @@ category_table
 | created_at        | datetime  | not_null              |
 | updated_at        | datetime  | not_null              |
 
-additional_details_table
+### additional_details_table
 
 | column_name | data_type | details               |
 |-------------|-----------|-----------------------|
