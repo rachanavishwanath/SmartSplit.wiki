@@ -6,9 +6,12 @@
 | name            | string    | not_null                  |
 | email           | string    | not_null, unique, indexed |
 | password_digest | string    | not_null                  |
-| session_token   | string    | not_null, indexed, unique |
+| session_token   | string    | not_null, unique, indexed | 
 | created_at      | datetime  | not_null                  |
 | updated_at      | datetime  | not_null                  |
+
+* index on email, unique: true
+* index on session_token, unique: true
 
 ### user_finance_table
 
@@ -21,6 +24,9 @@
 | created_at        | datetime  | not_null              |
 | updated_at        | datetime  | not_null              |
 
+* profile_id references id from user_table
+* index on profile_id,
+
 ### friends_table
 
 | column_name | data_type | details                        |
@@ -31,6 +37,9 @@
 | created_at  | datetime  | not_null                       |
 | updated_at  | datetime  | not_null                       |
 
+* profile_id references id of current_user
+* friend_id references users table
+ 
 ### expense_table
 
 | column_name           | data_type | details                        |
@@ -48,6 +57,14 @@
 | created_at            | datetime  | not_null                       |
 | updated_at            | datetime  | not_null                       |
 
+* profile_id references current_user, indexed
+* paid_by references friend_id from friends_table, indexed
+* category_id references id from category_table, indexed
+* sub_category_id references sub_category_id from category table, indexed
+* additional_details_id references id from additional_details table, indexed
+* split_type, inclusion in ['equally','unequally']
+* date is the date of expense (like lunch on 5th Sept)
+
 ### expense_details_table
 
 | column_name | data_type | details                        |
@@ -60,7 +77,17 @@
 | created_at  | datetime  | not_null                       |
 | updated_at  | datetime  | not_null                       |
 
-* total amount_paid for an expense id should always match up to the amount from expense table (as multiple people can pay share of total expense)
+* expense_id references id from expense table, indexed
+* friend_id references friend_id from friends_table, indexed
+* paid_by references friend_id/profile_id from friends_table
+  > In case a single person paying all the expense, paid_by refers 
+     > profile_id if the current_user pays all the expense
+     > friend_id if a friend pays all the expense
+     > amount_paid === amount from expense table
+  > In case of multiple people sharing expense, so possibility of multiple paid_by's for a single expense
+     > paid_by refers profile_id if current_user is sharing expense
+     > paid_by refers friend_id 
+     > total amount_paid for an expense_id should always be equal to amount from expense table
 
 ### category_table
 
@@ -75,6 +102,8 @@
 | created_at        | datetime  | not_null              |
 | updated_at        | datetime  | not_null              |
 
+* sub_category_id is nested under id  
+
 ### additional_details_table
 
 | column_name | data_type | details               |
@@ -85,4 +114,4 @@
 | created_at  | datetime  | not_null              |
 | updated_at  | datetime  | not_null              |
 
-* asset is an image or pdf
+* asset contain url of an image or pdf
