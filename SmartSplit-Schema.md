@@ -37,7 +37,6 @@
 |-----------------------|-----------|--------------------------------|
 | id                    | integer   | not_null, primary_key          |
 | profile_id            | integer   | not_null, foreign_key, indexed |
-| friend_id             | integer   | not_null, foreign_key, indexed |
 | amount                | float     | not_null                       |
 | description           | string    | not_null                       |
 | paid_by               | integer   | not_null, foreign_key, indexed |
@@ -48,6 +47,20 @@
 | split_type            | string    | not_null                       |
 | created_at            | datetime  | not_null                       |
 | updated_at            | datetime  | not_null                       |
+
+### Joins_table
+
+| column_name | data_type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not_null, primary_key          |
+| expense_id  | integer   | not_null, foreign_key, indexed |
+| friend_id   | integer   | not_null, foreign_key, indexed |
+| paid_by     | integer   | not_null, foreign_key, indexed |
+| amount_paid | float     |                                |
+| created_at  | datetime  | not_null                       |
+| updated_at  | datetime  | not_null                       |
+
+* total amount_paid for an expense id should always match up to the amount from expense table (as multiple people can pay share of total expense)
 
 ### category_table
 
