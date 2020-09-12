@@ -80,14 +80,14 @@
 * expense_id references id from expense table, indexed
 * friend_id references friend_id from friends_table, indexed
 * paid_by references friend_id/profile_id from friends_table
-  > In case a single person paying all the expense, paid_by refers 
-     > profile_id if the current_user pays all the expense
-     > friend_id if a friend pays all the expense
-     > amount_paid === amount from expense table
-  > In case of multiple people sharing expense, so possibility of multiple paid_by's for a single expense
-     > paid_by refers profile_id if current_user is sharing expense
-     > paid_by refers friend_id 
-     > total amount_paid for an expense_id should always be equal to amount from expense table
+  * In case a single person paying all the expense, paid_by refers 
+     * profile_id if the current_user pays all the expense
+     * friend_id if a friend pays all the expense
+     * amount_paid === amount from expense table
+  * In case of multiple people sharing expense, so possibility of multiple paid_by's for a single expense
+     * paid_by refers profile_id if current_user is sharing expense
+     * paid_by refers friend_id 
+     * total amount_paid for an expense_id should always be equal to amount from expense table
 
 ### category_table
 
