@@ -48,7 +48,6 @@
 | profile_id            | integer   | not_null, foreign_key, indexed |
 | amount                | float     | not_null                       |
 | description           | string    | not_null                       |
-| paid_by               | integer   | not_null, foreign_key, indexed |
 | category_id           | integer   | not_null, foreign_key, indexed |
 | sub_category_id       | integer   | foreign_key, indexed           |
 | additional_details_id | integer   | foreign_key, indexed           |
