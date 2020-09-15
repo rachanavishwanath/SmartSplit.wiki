@@ -95,10 +95,10 @@
 |-------------------|-----------|-----------------------|
 | id                | integer   | not_null, primary_key |
 | name              | string    | not_null              |
-| logo              | string    |                       |
+| logo              | string    | not_null              |
 | sub_category_id   | integer   | foreign_key, indexed  |
 | sub_category_name | string    |                       |
-| sub_category_logo | string    | not_null              |
+| sub_category_logo | string    |                       |
 | created_at        | datetime  | not_null              |
 | updated_at        | datetime  | not_null              |
 
