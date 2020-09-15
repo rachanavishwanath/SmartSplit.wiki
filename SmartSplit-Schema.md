@@ -62,6 +62,7 @@
 | profile_id            | integer   | not_null, foreign_key, indexed |
 | amount                | float     | not_null                       |
 | description           | string    | not_null                       |
+| group_id              | integer   | foreign_key, indexed           |
 | category_id           | integer   | not_null, foreign_key, indexed |
 | sub_category_id       | integer   | foreign_key, indexed           |
 | additional_details_id | integer   | foreign_key, indexed           |
@@ -71,6 +72,7 @@
 | updated_at            | datetime  | not_null                       |
 
 * profile_id references current_user, indexed
+* group_id refer id in groups_table
 * paid_by references friend_id from friends_table, indexed
 * category_id references id from category_table, indexed
 * sub_category_id references sub_category_id from category table, indexed
