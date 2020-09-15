@@ -37,7 +37,7 @@
 				type: "Home",
 				friend_id: [2, 3]
 			}
-		}
+		},
 		category: {
 			8: {
 				id: 8,
@@ -87,7 +87,7 @@
 				notes: "Lunch @Chipotle amoung Vaina, Rachana, vania and rasna",
 				asset: "receipt_url"
 			}
-		}
+		},
 		expenses: {
 			6: {
 				id: 6,
@@ -145,7 +145,7 @@
 				amount_borrowed: 3.99
 				settled: false #generated in model,
 			}
-		}
+		},
 		userFinance: {
 			20: {
 				id: 20,
