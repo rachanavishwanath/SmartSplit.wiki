@@ -13,7 +13,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-### user_finance_table
+### user_finances_table
 
 | column_name       | data_type | details               |
 |-------------------|-----------|-----------------------|
@@ -39,8 +39,22 @@
 
 * profile_id references id of current_user
 * friend_id references users table
- 
-### expense_table
+
+### groups_table
+
+| column_name | data_type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not_null, primary_key          |
+| name        | string    | not_null                       |
+| type        | string    | not_null                       |
+| friend_id   | integer   | not_null, foreign_key, indexed |
+| created_at  | datetime  | not_null                       |
+| updated_at  | datetime  | not_null                       | 
+
+* friend_id refers profile_id
+* type, inclusion: {in: ["Apartment", "House", "Trip", "Other"] }
+
+### expenses_table
 
 | column_name           | data_type | details                        |
 |-----------------------|-----------|--------------------------------|
@@ -83,12 +97,16 @@
      * profile_id if the current_user pays all the expense
      * friend_id if a friend pays all the expense
      * amount_paid === amount from expense table
+
+This feature is only available for groups:
+
   * In case of multiple people sharing expense, so possibility of multiple paid_by's for a single expense
      * paid_by refers profile_id if current_user is sharing expense
      * paid_by refers friend_id 
      * total amount_paid for an expense_id should always be equal to amount from expense table
 
-### category_table
+
+### categories_table
 
 | column_name       | data_type | details               |
 |-------------------|-----------|-----------------------|
