@@ -24,7 +24,7 @@
 | created_at        | datetime  | not_null              |
 | updated_at        | datetime  | not_null              |
 
-* profile_id references id from user_table
+* profile_id belongs_to user
 * index on profile_id,
 
 ### friends_table
@@ -65,18 +65,16 @@
 | group_id              | integer   | foreign_key, indexed           |
 | category_id           | integer   | not_null, foreign_key, indexed |
 | sub_category_id       | integer   | foreign_key, indexed           |
-| additional_details_id | integer   | foreign_key, indexed           |
 | date                  | date      | not_null                       |
 | split_type            | string    | not_null                       |
 | created_at            | datetime  | not_null                       |
 | updated_at            | datetime  | not_null                       |
 
 * profile_id references current_user, indexed
-* group_id refer id in groups_table
+* group_id belongs_to group
 * paid_by references friend_id from friends_table, indexed
 * category_id references id from category_table, indexed
 * sub_category_id references sub_category_id from category table, indexed
-* additional_details_id references id from additional_details table, indexed
 * split_type, inclusion in ['equally','unequally']
 * date is the date of expense (like lunch on 5th Sept)
 
@@ -125,12 +123,16 @@ This feature is only available for groups:
 
 ### additional_details_table
 
-| column_name | data_type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not_null, primary_key |
-| notes       | text      |                       |
-| asset       | string    |                       |
-| created_at  | datetime  | not_null              |
-| updated_at  | datetime  | not_null              |
+| column_name | data_type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not_null, primary_key          |
+| expense_id  | integer   | not_null, foreign_key, indexed |
+| author_id   | integer   | not_null, foreign_key, indexed |
+| notes       | text      |                                |
+| asset       | string    |                                |
+| created_at  | datetime  | not_null                       |
+| updated_at  | datetime  | not_null                       |
 
 * asset contain url of an image or pdf
+* expense_id belongs_to expense
+* author_id belongs_to author
