@@ -170,7 +170,7 @@
 		settle_up_modal: true/ false,
 		add_friends_modal: true/ false,	 
 	},
-	errors: ["Whoops! We couldn’t find an account for that email address and password. Maybe you’ve forgotten your password?", ],
+	errors: ["Whoops! We couldn’t find an account for that email address and password. Maybe you’ve forgotten your password?", "Password is too short (minimum is 8 characters)", "rachana.gujrathi@gmail.com already belongs to another account. If rachana.gujrathi@gmail.com is your email address, you can reset your password from our password reset page." ],
 	alerts: ["You must enter an amount", "You must enter a description", "The total of everyone's paid shares($10.98) is different than the total cost($11.98)"]
 	},
 	session: { currentUserId: 1 }
