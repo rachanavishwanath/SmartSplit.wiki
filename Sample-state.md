@@ -84,6 +84,8 @@
 		additional_details: {
 			1: {
 				id: 1,
+				expense_id: 6,
+				author_id: 2,
 				notes: "Lunch @Chipotle amoung Vaina, Rachana, vania and rasna",
 				asset: "receipt_url"
 			}
@@ -96,7 +98,6 @@
 				description: "lunch",
 				category_id: 8,
 				sub_category_id: 3,
-				additional_details_id: 1,
 				date: 2020-08-15,
 				split-type: "equally"
 			},
@@ -153,7 +154,8 @@
 				amount_payable: 3.99,
 				amount_receivable: 26.97
 			}
-		}
+		},
+
 
 	},
 	ui: {
