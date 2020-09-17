@@ -1,11 +1,11 @@
 Components are organized as follow:
 
-* Root
-  * App
-    * Dashboard component
-    * navBar component
-    * LeftSideBar component
-    * RightSideBar component
+* `Root`
+  * `App`
+    * `Dashboard` component
+    * `navBar` component
+    * `LeftSideBar` component
+    * `RightSideBar` component
 
 The following routes, defined in App, will render components between the above components:
 
