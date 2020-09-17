@@ -8,13 +8,14 @@ SmartSplit, a 'Splitwise' clone, allows users a split expenses among friends, en
  * Users can use a demo login to try the site
  * Users can't use certain features like adding an expense, settling expense without logging in
 
-### 3. Friending and styling (24/09/2020, 3 days)
+### 3. Friending, add expense and styling (24/09/2020, 3 days)
 
- * Logged in users can add friends 
+ * Logged in users can add friends, edit friends info, add expense, settle expense, delete expenses 
 
-### 4. Adding expense and styling (26/09/2020, 4 days)
+### 4. fine tuning above feature, error handling (26/09/2020, 4 days)
 
- * Logged in user should be able to add an expense, sharing it among friends
+ * Invalid expense entry, invalid credentials
  * Logged in user can see total amount owed to him and owed_by him
+ * Bug free navigation throughout all features 
 
 ### 5. Production README (2/10/2020, 0.5 days)
