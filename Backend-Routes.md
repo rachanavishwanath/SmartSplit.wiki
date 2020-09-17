@@ -45,3 +45,6 @@ HTML##
 * `GET api/:expense_id/additional_details/` - gets all additional_details of an expense
 * `POST api/:expense_id/additional_details/` - creates additional_details for an expense
 * `DELETE api/additional_details/:additional_details` - deletes an additional_detail
+
+### `categories`
+* `GET api/categories` - fetches all categories and subcategories
