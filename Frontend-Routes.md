@@ -7,7 +7,7 @@ Components are organized as follow:
     * `LeftSideBar` component
     * `RightSideBar` component
 
-The following routes, defined in App, will render components between the above components:
+The following routes, defined in App, will render components below `navBar` component:
 
 * `/`
   * `Splash`
