@@ -65,6 +65,7 @@
 | group_id              | integer   | foreign_key, indexed           |
 | category_id           | integer   | not_null, foreign_key, indexed |
 | sub_category_id       | integer   | foreign_key, indexed           |
+| additional_details_id | integer   | foreign_key, indexed           |
 | date                  | date      | not_null                       |
 | split_type            | string    | not_null                       |
 | created_at            | datetime  | not_null                       |
@@ -72,7 +73,8 @@
 
 * profile_id references current_user, indexed
 * group_id belongs_to group
-* paid_by references friend_id from friends_table, indexed
+* additional_detail_id belongs to additional_details
+* paid_by references friend_id from friends_table, indexed (remove this. Expense table does not have paid_by anymore. Talk to PM before removing this)
 * category_id references id from category_table, indexed
 * sub_category_id references sub_category_id from category table, indexed
 * split_type, inclusion in ['equally','unequally']
