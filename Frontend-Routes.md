@@ -11,9 +11,10 @@ The following routes, defined in App, will render components below `navBar` comp
 
 * `/`
   * `Splash`
-     * `Dashboard` component in the middle
-     * `LeftSideBar` component on the left
-     * `RightSideBar` component on the right
+* `/dashboard`
+  * `Dashboard` component in the middle
+  * `LeftSideBar` component on the left
+  * `RightSideBar` component on the right
 * `/all`
   * `ExpenseComponent`
   * `ExpenseIndex`
