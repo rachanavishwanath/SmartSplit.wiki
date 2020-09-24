@@ -9,17 +9,17 @@ SmartSplit, a 'Splitwise' clone, allows users a split expenses among friends, en
  * Users can't use certain features like adding an expense, settling expense without logging in
  * Appropriate error messages should be populated
 
-### 3. Friending, error handling and styling (24/09/2020, 2 days)
+### 3. Add expense, settle expense, error handling and styling (24/09/2020, 2 days)
+
+ * Logged in users can add expense, settle expense, delete expenses
+ * Add expense button should show a modal. All related modals should be displayed correctly i.e. type of expense, date of expenditure, paid_by, clicking these should show appropriate modals
+
+### 4. Friending, error handling and styling (28/09/2020, 2 days)
 
  * Logged in users can add friends, edit friends info, delete friend
  * Errors occurred while adding expense should be displayed
    * Amount shared > total amount should throw error
    * Trying to add expense without description, amount should throw error
-
-### 4. Add expense, settle expense, error handling and styling (28/09/2020, 2 days)
-
- * Logged in users can add expense, settle expense, delete expenses
- * Add expense button should show a modal. All related modals should be displayed correctly i.e. type of expense, date of expenditure, paid_by, clicking these should show appropriate modals
 
  ### 5. Transaction history, styling (30/09/2020, 2 days)
 
