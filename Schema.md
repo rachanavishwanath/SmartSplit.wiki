@@ -47,11 +47,9 @@
 | id              | integer   | not_null, primary_key          |
 | name            | string    | not_null                       |
 | type            | string    | not_null                       |
-| group_friend_id | integer   | not_null, foreign_key, indexed |
 | created_at      | datetime  | not_null                       |
 | updated_at      | datetime  | not_null                       |
 
-* group_friend_id belongs_to group_friend_table
 * type, inclusion: {in: ["Apartment", "House", "Trip", "Other"] }
 
 ### group_friend_table
@@ -76,8 +74,6 @@
 | amount                | float     | not_null                       |
 | description           | string    | not_null                       |
 | category_id           | integer   | not_null, foreign_key, indexed |
-| sub_category_id       | integer   | foreign_key, indexed           |
-| additional_details_id | integer   | foreign_key, indexed           |
 | payable_id            | bigint    | not_null, indexed              |
 | payable_type          | string    | not_null, indexed              |
 | date                  | date      | not_null                       |
@@ -90,10 +86,7 @@
 * payable_id will refer
   * friend_id if 2 people are sharing expense, payable_type: friend
   * group_id if expense is shared between a group, payable_type: group
-* additional_detail_id belongs to additional_details
-* paid_by references friend_id from friends_table, indexed (remove this. Expense table does not have paid_by anymore. Talk to PM before removing this)
 * category_id references id from category_table, indexed
-* sub_category_id references sub_category_id from category table, indexed
 * split_type, inclusion in ['equally','unequally']
 * date is the date of expense (like lunch on 5th Sept)
 
@@ -130,13 +123,10 @@ This feature is only available for groups:
 | id                | integer   | not_null, primary_key |
 | name              | string    | not_null              |
 | logo              | string    | not_null              |
-| sub_category_id   | integer   | foreign_key, indexed  |
-| sub_category_name | string    |                       |
-| sub_category_logo | string    |                       |
 | created_at        | datetime  | not_null              |
 | updated_at        | datetime  | not_null              |
 
-* sub_category_id is nested under id  
+* id belongs_to itself
 
 ### additional_details_table
 
