@@ -13,20 +13,6 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-### user_finances_table
-
-| column_name       | data_type | details               |
-|-------------------|-----------|-----------------------|
-| id                | integer   | not_null, primary_key |
-| profile_id        | integer   | not_null, foreign_key |
-| amount_payable    | float     |                       |
-| amount_receivable | float     |                       |
-| created_at        | datetime  | not_null              |
-| updated_at        | datetime  | not_null              |
-
-* profile_id belongs_to user
-* index on profile_id,
-
 ### friends_table
 
 | column_name | data_type | details                        |
