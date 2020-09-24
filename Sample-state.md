@@ -72,11 +72,12 @@
 				description: "lunch",
 				category_id: 8,
 				sub_category_id: 3,
-				additional_details: 1,
+				additional_details: [1,2]
 				payable_id: 1,
 				payable_type: friend
 				date: 2020-08-15,
-				split-type: "equally"
+				split-type: "equally",
+                                expense_details: 1
 			},
 			7: {
 				id: 7,
@@ -87,7 +88,8 @@
 				payable_id: 1,
 				payable_type: group
 				date: 2020-08-15,
-				split-type: "unequally"
+				split-type: "unequally",
+                                expense_details: [2, 3]
 			}
 		},
 		expense_details: {
@@ -103,8 +105,17 @@
 			2: {
 				id: 2,
 				expense_id: 7,
-				paid_by: [2, 3]
-				amount_paid: [7.99, 3.99]
+				paid_by: 2
+				amount_paid: 7.99
+				amount_owed: 0 #generated in model
+				amount_borrowed: 3.99
+				settled: false #generated in model,
+			}
+                        3: {
+				id: 3,
+				expense_id: 7,
+				paid_by: 3
+				amount_paid: 3.99
 				amount_owed: 0 #generated in model
 				amount_borrowed: 3.99
 				settled: false #generated in model,
