@@ -33,9 +33,6 @@ HTML##
 * `PATCH api/expenses/:expense_id` - update expense
 * `DELETE api/expenses/:expense_id` - remove expense
 
-### `user_finances`
-* `GET api/finance/` - fetches financial state of the logged in user
-
 ### `expense_details`
 * `GET api/:expense_id/expense_details` - gets expense details of the expense
 * `PATCH api/expense_details/:expense_details_id` - updates expense details of the expense
