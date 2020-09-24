@@ -136,10 +136,10 @@ This feature is only available for groups:
 | expense_id  | integer   | not_null, foreign_key, indexed |
 | author_id   | integer   | not_null, foreign_key, indexed |
 | notes       | text      |                                |
-| asset       | string    |                                |
+| asset_url   | string    |                                |
 | created_at  | datetime  | not_null                       |
 | updated_at  | datetime  | not_null                       |
 
-* asset contain url of an image or pdf
+* asset_url contain url of an image or pdf
 * expense_id belongs_to expense
 * author_id belongs_to author
