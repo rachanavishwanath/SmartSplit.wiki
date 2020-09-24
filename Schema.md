@@ -107,6 +107,7 @@ This feature is only available for groups:
 | column_name       | data_type | details               |
 |-------------------|-----------|-----------------------|
 | id                | integer   | not_null, primary_key |
+| sub_category_id   | string    | not_null              |
 | name              | string    | not_null              |
 | logo_url          | string    | not_null              |
 | created_at        | datetime  | not_null              |
