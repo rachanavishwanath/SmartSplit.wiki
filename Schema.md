@@ -122,7 +122,7 @@ This feature is only available for groups:
 |-------------------|-----------|-----------------------|
 | id                | integer   | not_null, primary_key |
 | name              | string    | not_null              |
-| logo              | string    | not_null              |
+| logo_url          | string    | not_null              |
 | created_at        | datetime  | not_null              |
 | updated_at        | datetime  | not_null              |
 
